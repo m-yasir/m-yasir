@@ -15,10 +15,10 @@
 
 ## 🤩 What gets me excited
 
-- Frontend engineering
+- AI/Machine Learning
+- Operating Systems
 - Distributed Systems
 - Networks
-- AI/Machine Learning
 
 I mostly work with Javascript/Typescript technologies, with occassional dippity dip into python, go lang, cpp etc.
 
